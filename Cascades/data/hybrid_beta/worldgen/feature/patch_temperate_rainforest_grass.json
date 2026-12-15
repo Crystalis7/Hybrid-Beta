@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:short_grass"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:fern"
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "id": "minecraft:large_fern"
+        },
+        "weight": 1
+      }
+    ],
+    "type": "minecraft:weighted"
+  }
+}
