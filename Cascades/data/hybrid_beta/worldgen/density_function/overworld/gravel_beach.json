@@ -1,8 +1,12 @@
 {
-    "type": "flat_cache",
-    "argument": {
-      "type": "cache_2d",
-      "argument": {
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:slice",
+    "axis": "y",
+    "coordinate": 0,
+    "input": {
+      "type": "minecraft:cache",
+      "input": {
         "type": "noise",
         "noise": "hybrid_beta:gravel_beach",
         "xz_scale": 1,
@@ -10,3 +14,4 @@
       }
     }
   }
+}

@@ -5,12 +5,12 @@
   "input": "hybrid_beta:overworld/river_carver/noise_selector",
   "when_in_range": {
     "type": "add",
-    "argument1": -0.0625,
-    "argument2": {
+    "left": -0.0625,
+    "right": {
       "type": "minecraft:add",
-      "argument1": {
+      "left": {
         "type": "minecraft:mul",
-        "argument1": {
+        "left": {
           "type": "minecraft:spline",
           "spline": {
             "coordinate": "minecraft:overworld/continents",
@@ -43,47 +43,55 @@
             ]
           }
         },
-        "argument2": {
+        "right": {
           "type": "add",
-          "argument1": {
+          "left": {
             "type": "minecraft:abs",
-            "argument": {
+            "input": {
               "type": "interpolated",
-              "argument": {
+              "input": {
                 "type": "minecraft:mul",
-                "argument1": 0.4,
-                "argument2": {
-                  "type": "y_clamped_gradient",
-                  "from_y": 24,
-                  "to_y": 64,
+                "left": 0.4,
+                "right": {
+                  "type": "minecraft:gradient",
                   "from_value": -1,
-                  "to_value": 0
+                  "to_value": 0,
+                  "axis": "y",
+                  "tiling": "clamp_to_edge",
+                  "from_coordinate": 24,
+                  "to_coordinate": 64
                 }
-              }
+              },
+              "cell_size_xz": 4,
+              "cell_size_y": 8
             }
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:abs",
-            "argument": {
+            "input": {
               "type": "interpolated",
-              "argument": {
+              "input": {
                 "type": "minecraft:mul",
-                "argument1": "minecraft:overworld/ridges",
-                "argument2": {
-                  "type": "y_clamped_gradient",
-                  "from_y": 50,
-                  "to_y": 96,
+                "left": "minecraft:overworld/ridges",
+                "right": {
+                  "type": "minecraft:gradient",
                   "from_value": 2.25,
-                  "to_value": 0
+                  "to_value": 0,
+                  "axis": "y",
+                  "tiling": "clamp_to_edge",
+                  "from_coordinate": 50,
+                  "to_coordinate": 96
                 }
-              }
+              },
+              "cell_size_xz": 4,
+              "cell_size_y": 8
             }
           }
         }
       },
-      "argument2": {
+      "right": {
         "type": "minecraft:mul",
-        "argument1": {
+        "left": {
           "type": "minecraft:spline",
           "spline": {
             "coordinate": "minecraft:overworld/continents",
@@ -116,89 +124,101 @@
             ]
           }
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:interpolated",
-          "argument": {
+          "input": {
             "type": "minecraft:range_choice",
             "input": "minecraft:overworld/erosion",
             "min_inclusive": -1000,
             "max_exclusive": -0.275,
             "when_in_range": {
               "type": "add",
-              "argument1": {
+              "left": {
                 "type": "minecraft:abs",
-                "argument": {
+                "input": {
                   "type": "minecraft:mul",
-                  "argument1": 0.4,
-                  "argument2": {
+                  "left": 0.4,
+                  "right": {
                     "type": "minecraft:range_choice",
                     "input": "minecraft:overworld/erosion",
                     "min_inclusive": -1000,
                     "max_exclusive": -0.375,
                     "when_in_range": {
-                      "type": "y_clamped_gradient",
-                      "from_y": -16,
-                      "to_y": 152,
+                      "type": "minecraft:gradient",
                       "from_value": -1,
-                      "to_value": 1
+                      "to_value": 1,
+                      "axis": "y",
+                      "tiling": "clamp_to_edge",
+                      "from_coordinate": -16,
+                      "to_coordinate": 152
                     },
                     "when_out_of_range": {
-                      "type": "y_clamped_gradient",
-                      "from_y": 24,
-                      "to_y": 64,
+                      "type": "minecraft:gradient",
                       "from_value": -1,
-                      "to_value": 0
+                      "to_value": 0,
+                      "axis": "y",
+                      "tiling": "clamp_to_edge",
+                      "from_coordinate": 24,
+                      "to_coordinate": 64
                     }
                   }
                 }
               },
-              "argument2": {
+              "right": {
                 "type": "minecraft:abs",
-                "argument": {
+                "input": {
                   "type": "minecraft:mul",
-                  "argument1": "minecraft:overworld/ridges",
-                  "argument2": {
-                    "type": "y_clamped_gradient",
-                    "from_y": 64,
-                    "to_y": 112,
+                  "left": "minecraft:overworld/ridges",
+                  "right": {
+                    "type": "minecraft:gradient",
                     "from_value": 1.5,
-                    "to_value": 4
+                    "to_value": 4,
+                    "axis": "y",
+                    "tiling": "clamp_to_edge",
+                    "from_coordinate": 64,
+                    "to_coordinate": 112
                   }
                 }
               }
             },
             "when_out_of_range": {
               "type": "add",
-              "argument1": {
+              "left": {
                 "type": "minecraft:abs",
-                "argument": {
+                "input": {
                   "type": "minecraft:mul",
-                  "argument1": 0.4,
-                  "argument2": {
-                    "type": "y_clamped_gradient",
-                    "from_y": 24,
-                    "to_y": 64,
+                  "left": 0.4,
+                  "right": {
+                    "type": "minecraft:gradient",
                     "from_value": -1,
-                    "to_value": 0
+                    "to_value": 0,
+                    "axis": "y",
+                    "tiling": "clamp_to_edge",
+                    "from_coordinate": 24,
+                    "to_coordinate": 64
                   }
                 }
               },
-              "argument2": {
+              "right": {
                 "type": "minecraft:abs",
-                "argument": {
+                "input": {
                   "type": "minecraft:mul",
-                  "argument1": "minecraft:overworld/ridges",
-                  "argument2": {
-                    "type": "y_clamped_gradient",
-                    "from_y": 50,
-                    "to_y": 96,
+                  "left": "minecraft:overworld/ridges",
+                  "right": {
+                    "type": "minecraft:gradient",
                     "from_value": 2.25,
-                    "to_value": 0
+                    "to_value": 0,
+                    "axis": "y",
+                    "tiling": "clamp_to_edge",
+                    "from_coordinate": 50,
+                    "to_coordinate": 96
                   }
                 }
               }
             }
-          }
+          },
+          "cell_size_xz": 4,
+          "cell_size_y": 8
         }
       }
     }

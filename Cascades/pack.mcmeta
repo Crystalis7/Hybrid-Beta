@@ -1,10 +1,16 @@
 {
   "pack": {
-    "min_format": 107,
-    "max_format": 107,
+    "min_format": [
+      121,
+      0
+    ],
+    "max_format": [
+      121,
+      0
+    ],
     "description": [
       {
-        "text": "§bMaking Minecraft more inspiring!§f [26.2]"
+        "text": "§bMaking Minecraft more inspiring!§f [26.3]"
       }
     ]
   },
