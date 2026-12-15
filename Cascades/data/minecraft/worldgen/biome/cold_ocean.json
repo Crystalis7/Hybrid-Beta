@@ -153,6 +153,12 @@
         "weight": 3,
         "minCount": 1,
         "maxCount": 4
+      },
+      {
+        "type": "minecraft:nautilus",
+        "weight": 2,
+        "minCount": 1,
+        "maxCount": 1
       }
     ],
     "water_ambient": [
