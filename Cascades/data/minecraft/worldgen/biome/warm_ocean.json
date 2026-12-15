@@ -165,6 +165,11 @@
           ],
           "water_creature": [
             {
+              "type": "minecraft:nautilus",
+              "weight": 5,
+              "count": 1
+            },
+            {
               "type": "minecraft:squid",
               "weight": 10,
               "count": 4
