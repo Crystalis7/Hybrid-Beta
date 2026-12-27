@@ -194,6 +194,11 @@
                 "min_inclusive": 1,
                 "max_inclusive": 4
               }
+            },
+            {
+              "type": "minecraft:nautilus",
+              "weight": 2,
+              "count": 1
             }
           ],
           "water_ambient": [
