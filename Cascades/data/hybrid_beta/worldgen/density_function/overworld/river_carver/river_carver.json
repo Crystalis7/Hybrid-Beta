@@ -48,7 +48,7 @@
           "left": {
             "type": "minecraft:abs",
             "input": {
-              "type": "interpolated",
+              "type": "minecraft:upscale",
               "input": {
                 "type": "minecraft:mul",
                 "left": 0.4,
@@ -62,14 +62,24 @@
                   "to_coordinate": 64
                 }
               },
-              "cell_size_xz": 4,
-              "cell_size_y": 8
+              "x": {
+                "mode": "interpolate_linear",
+                "cell_size": 4
+              },
+              "y": {
+                "mode": "interpolate_linear",
+                "cell_size": 8
+              },
+              "z": {
+                "mode": "interpolate_linear",
+                "cell_size": 4
+              }
             }
           },
           "right": {
             "type": "minecraft:abs",
             "input": {
-              "type": "interpolated",
+              "type": "minecraft:upscale",
               "input": {
                 "type": "minecraft:mul",
                 "left": "minecraft:overworld/ridges",
@@ -83,8 +93,18 @@
                   "to_coordinate": 96
                 }
               },
-              "cell_size_xz": 4,
-              "cell_size_y": 8
+              "x": {
+                "mode": "interpolate_linear",
+                "cell_size": 4
+              },
+              "y": {
+                "mode": "interpolate_linear",
+                "cell_size": 8
+              },
+              "z": {
+                "mode": "interpolate_linear",
+                "cell_size": 4
+              }
             }
           }
         }
@@ -125,7 +145,7 @@
           }
         },
         "right": {
-          "type": "minecraft:interpolated",
+          "type": "minecraft:upscale",
           "input": {
             "type": "minecraft:range_choice",
             "input": "minecraft:overworld/erosion",
@@ -217,8 +237,18 @@
               }
             }
           },
-          "cell_size_xz": 4,
-          "cell_size_y": 8
+          "x": {
+            "mode": "interpolate_linear",
+            "cell_size": 4
+          },
+          "y": {
+            "mode": "interpolate_linear",
+            "cell_size": 8
+          },
+          "z": {
+            "mode": "interpolate_linear",
+            "cell_size": 4
+          }
         }
       }
     }

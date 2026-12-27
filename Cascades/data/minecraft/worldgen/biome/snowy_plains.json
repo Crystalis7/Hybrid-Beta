@@ -138,6 +138,11 @@
               "type": "minecraft:stray",
               "weight": 80,
               "count": 4
+            },
+            {
+              "type": "minecraft:frostbite",
+              "weight": 10,
+              "count": 4
             }
           ],
           "creature": [

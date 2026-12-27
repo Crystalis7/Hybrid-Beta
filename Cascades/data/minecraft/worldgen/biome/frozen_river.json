@@ -138,6 +138,16 @@
               "type": "minecraft:drowned",
               "weight": 1,
               "count": 1
+            },
+            {
+              "type": "minecraft:frostbite",
+              "weight": 25,
+              "count": 4
+            },
+            {
+              "type": "minecraft:stray",
+              "weight": 95,
+              "count": 4
             }
           ],
           "creature": [],

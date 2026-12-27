@@ -1,7 +1,4 @@
 {
-  "default_block": {
-    "id": "minecraft:stone"
-  },
   "default_fluid": {
     "id": "minecraft:water",
     "properties": {
@@ -26,7 +23,7 @@
           "type": "minecraft:mul",
           "left": 0.64,
           "right": {
-            "type": "minecraft:interpolated",
+            "type": "minecraft:upscale",
             "input": {
               "type": "minecraft:blend_density",
               "input": {
@@ -71,8 +68,18 @@
                 }
               }
             },
-            "cell_size_xz": 4,
-            "cell_size_y": 8
+            "x": {
+              "mode": "interpolate_linear",
+              "cell_size": 4
+            },
+            "y": {
+              "mode": "interpolate_linear",
+              "cell_size": 8
+            },
+            "z": {
+              "mode": "interpolate_linear",
+              "cell_size": 4
+            }
           }
         }
       },
@@ -100,10 +107,20 @@
       "y_scale": 0.0
     },
     "chunk_surface_level": {
-      "type": "minecraft:interpolated",
-      "cell_size_xz": 16,
-      "cell_size_y": 1,
-      "input": 0.0
+      "type": "minecraft:upscale",
+      "input": 0.0,
+      "x": {
+        "mode": "interpolate_linear",
+        "cell_size": 16
+      },
+      "y": {
+        "mode": "interpolate_linear",
+        "cell_size": 1
+      },
+      "z": {
+        "mode": "interpolate_linear",
+        "cell_size": 16
+      }
     }
   },
   "sea_level": 32,
@@ -1169,6 +1186,14 @@
                                 "id": "minecraft:stone"
                               }
                             }
+                          },
+                          {
+                            "type": "minecraft:condition",
+                            "if_true": {
+                              "type": "minecraft:biome",
+                              "biome_is": "minecraft:ice_caves"
+                            },
+                            "then_run": "minecraft:overworld/biome_surface/ice_caves"
                           }
                         ]
                       },
@@ -1945,6 +1970,14 @@
                                 "id": "minecraft:stone"
                               }
                             }
+                          },
+                          {
+                            "type": "minecraft:condition",
+                            "if_true": {
+                              "type": "minecraft:biome",
+                              "biome_is": "minecraft:ice_caves"
+                            },
+                            "then_run": "minecraft:overworld/biome_surface/ice_caves"
                           }
                         ]
                       },
@@ -2259,6 +2292,14 @@
       {
         "type": "minecraft:condition",
         "if_true": {
+          "type": "minecraft:biome",
+          "biome_is": "minecraft:ice_caves"
+        },
+        "then_run": "minecraft:overworld/ice_cave_bands"
+      },
+      {
+        "type": "minecraft:condition",
+        "if_true": {
           "type": "minecraft:vertical_gradient",
           "false_at_and_above": {
             "absolute": 8
@@ -2276,6 +2317,12 @@
               "axis": "y"
             }
           }
+        }
+      },
+      {
+        "type": "minecraft:block",
+        "result_state": {
+          "id": "minecraft:stone"
         }
       }
     ]
