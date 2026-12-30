@@ -33096,6 +33096,36 @@
         {
           "parameters": {
             "weirdness": [
+              0.56666666,
+              1.1
+            ],
+            "continentalness": [
+              -1.05,
+              -0.18
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "temperature": [
+              -1,
+              -0.5
+            ],
+            "humidity": [
+              -1,
+              0.7
+            ],
+            "depth": [
+              0.2,
+              0.9
+            ],
+            "offset": 0
+          },
+          "biome": "minecraft:ice_caves"
+        },
+        {
+          "parameters": {
+            "weirdness": [
               -1,
               1
             ],
